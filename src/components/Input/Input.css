@@ -1,0 +1,26 @@
+.input-field {
+  position: relative;
+  margin-top: 24px;
+}
+
+.input-label {
+  position: absolute;
+  top: -12px;
+  left: 12px;
+  background: var(--input-label-bg, #f7f8f9);
+  padding: 0 6px;
+  font-size: 0.875rem;
+  color: #6c25ff;
+}
+
+.input-input {
+  width: 100%;
+  border: 1px solid #d1d5db;
+  border-radius: 0.5rem;
+  padding: 16px;
+  outline: none;
+}
+
+.input-input:focus {
+  border-color: #6c25ff;
+}

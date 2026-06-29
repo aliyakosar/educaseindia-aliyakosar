@@ -1,0 +1,95 @@
+.account-page {
+  min-height: 100vh;
+  background: #f3f4f6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.account-card {
+  width: 390px;
+  height: 844px;
+  background: gray-100;
+  border: 1px solid #d1d5db;
+}
+
+.account-header {
+  height: 80px;
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.05);
+}
+
+.account-header h1 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin: 0;
+}
+
+.account-profile-row {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 32px 20px;
+}
+
+.account-avatar-wrap {
+  position: relative;
+  width: 96px;
+  height: 96px;
+}
+
+.account-avatar {
+  width: 100%;
+  height: 100%;
+  border-radius: 9999px;
+  object-fit: cover;
+  display: block;
+}
+
+.account-avatar-button {
+  position: absolute;
+  right: -6px;
+  bottom: -6px;
+  width: 36px;
+  height: 36px;
+  border-radius: 9999px;
+  background: #6c25ff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  border: 3px solid #ffffff;
+  cursor: pointer;
+}
+
+.account-details {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.account-name {
+  margin: 0;
+  font-size: 1.125rem;
+  font-weight: 700;
+}
+
+.account-email {
+  margin-top: 4px;
+  color: #374151;
+}
+
+.account-description {
+  margin: 16px 20px 0;
+  color: #1f2937;
+  line-height: 1.75;
+}
+
+.account-divider {
+  margin: 20px 0 0;
+  width: 100%;
+  border-bottom: 2px dashed #d1d5db;
+}

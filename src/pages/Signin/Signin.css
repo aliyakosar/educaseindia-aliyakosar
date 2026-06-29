@@ -1,0 +1,82 @@
+.signin-page {
+    min-height: 100vh;
+    background: #f3f4f6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.signin-card {
+    width: 390px;
+    height: 844px;
+    background: gray-100;
+    border: 1px solid #d1d5db;
+    padding: 40px 24px 0;
+    --input-label-bg: #f3f4f6;
+}
+
+.signin-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    line-height: 1.1;
+    color: #111827;
+    margin: 0;
+}
+
+.signin-copy {
+    margin-top: 20px;
+    color: #6b7280;
+    font-size: 1.25rem;
+    line-height: 1.75rem;
+}
+
+.signin-form {
+    margin-top: 40px;
+}
+
+.signin-field {
+    position: relative;
+    margin-top: 24px;
+}
+
+.signin-label {
+    position: absolute;
+    top: -12px;
+    left: 12px;
+    background: #f7f8f9;
+    padding: 0 6px;
+    font-size: 0.875rem;
+    color: #6c25ff;
+}
+
+.signin-input {
+    width: 100%;
+    border: 1px solid #d1d5db;
+    border-radius: 0.5rem;
+    padding: 16px;
+    outline: none;
+}
+
+.signin-input:focus {
+    border-color: #6c25ff;
+}
+
+.signin-button {
+    width: 100%;
+    margin-top: 32px;
+    background: #9ca3af;
+    color: #ffffff;
+    padding: 16px 0;
+    border: none;
+    border-radius: 0.5rem;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.signin-button:hover {
+    background: #6b7280;
+}
+
+.signin-button.signin-button-active {
+    background: #6c25ff;
+}

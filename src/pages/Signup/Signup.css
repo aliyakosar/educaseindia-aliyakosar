@@ -1,0 +1,103 @@
+.signup-page {
+  min-height: 100vh;
+  background: #f7f8f9;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.signup-card {
+  width: 390px;
+  height: 844px;
+  background: gray-100;
+  border: 1px solid #d1d5db;
+  padding: 40px 24px 0;
+  display: flex;
+  flex-direction: column;
+  --input-label-bg: #f7f8f9;
+}
+
+.signup-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1.1;
+  margin: 0;
+  color: #111827;
+}
+
+.signup-form {
+  margin-top: 10px;
+  display: flex;
+  flex-direction: column;
+  /* gap: 20px; */
+  flex: 1;
+}
+
+.signup-field {
+  position: relative;
+}
+
+.signup-label {
+  position: absolute;
+  top: -12px;
+  left: 12px;
+  background: #f7f8f9;
+  padding: 0 6px;
+  font-size: 0.875rem;
+  color: #6c25ff;
+}
+
+.signup-input {
+  width: 100%;
+  border: 1px solid #d1d5db;
+  border-radius: 12px;
+  padding: 16px;
+  outline: none;
+}
+
+.signup-radio-group {
+  margin-top: 8px;
+}
+
+.signup-radio-label {
+  margin: 0;
+  font-weight: 500;
+}
+
+.signup-required {
+  color: #ef4444;
+}
+
+.signup-radio-row {
+  display: flex;
+  gap: 24px;
+  margin-top: 12px;
+}
+
+.signup-radio-option {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.signup-radio {
+  accent-color: #6c25ff;
+}
+
+.signup-button {
+  width: 100%;
+  margin-top: auto;
+  margin-bottom: 20px;
+  padding: 16px 0;
+  border: none;
+  border-radius: 12px;
+  background: #6c25ff;
+  color: #ffffff;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.signup-button:hover {
+  background: #5a1fe0;
+}

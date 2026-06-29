@@ -1,0 +1,26 @@
+.button {
+  width: 100%;
+  border: none;
+  border-radius: 0.75rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.button-primary {
+  background: #6c25ff;
+  color: #ffffff;
+}
+
+.button-primary:hover {
+  background: #5a1fe0;
+}
+
+.button-secondary {
+  background: #9ca3af;
+  color: #ffffff;
+}
+
+.button-secondary:hover {
+  background: #6b7280;
+}
